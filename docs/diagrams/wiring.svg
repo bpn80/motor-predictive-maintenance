@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="white"/>
+<rect x="40" y="100" width="270" height="220" rx="14" fill="#e8eef8" stroke="#23395d" stroke-width="3"/>
+<text x="175" y="135" text-anchor="middle" font-size="22" font-weight="bold">ESP32 DevKit</text>
+<text x="70" y="185" font-size="17">GPIO21  SDA</text><text x="70" y="225" font-size="17">GPIO22  SCL</text><text x="70" y="265" font-size="17">GPIO34  Current ADC</text>
+<rect x="620" y="70" width="220" height="95" rx="10" fill="#fff4df" stroke="#a66b00" stroke-width="2"/><text x="730" y="125" text-anchor="middle" font-size="18">MPU6050</text>
+<rect x="620" y="245" width="220" height="95" rx="10" fill="#fff4df" stroke="#a66b00" stroke-width="2"/><text x="730" y="300" text-anchor="middle" font-size="18">Current sensor</text>
+<path d="M310 185 H470 V105 H620" stroke="#2673c9" stroke-width="4" fill="none"/><path d="M310 225 H500 V135 H620" stroke="#2673c9" stroke-width="4" fill="none"/><path d="M310 265 H540 V292 H620" stroke="#d22" stroke-width="4" fill="none"/>
+<text x="450" y="385" text-anchor="middle" font-size="16">Signal paths only — power and ground per exact module datasheets; motor powered by driver.</text>
+</svg>

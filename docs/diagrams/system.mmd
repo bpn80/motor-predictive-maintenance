@@ -1,0 +1,8 @@
+flowchart LR
+  A[Low-voltage motor] --> B[MPU6050 + current sensor]
+  B --> C[ESP32]
+  C --> D[MQTT broker]
+  D --> E[Python logger]
+  E --> F[Window feature extraction]
+  F --> G[Isolation Forest]
+  G --> H[Anomaly score display]
